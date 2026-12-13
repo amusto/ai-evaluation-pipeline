@@ -4,6 +4,19 @@ Build an interview demo that accepts an evaluation run through Python/FastAPI, p
 
 Aim for an end-to-end demo by Day 2. Use Day 3, if available, for deeper Databricks practice and interview rehearsal.
 
+
+## What we’ll build
+
+```mermaid
+flowchart TD
+    API["FastAPI"] --> DB["PostgreSQL run and event"]
+    DB --> Worker["Python worker"]
+    Worker --> Eval["MLflow evaluation"]
+    Eval --> Delta["Databricks Bronze"]
+    Delta --> Report["SQL regression report"]
+```
+
+
 ## Proposed monorepo
 
 | Area | Responsibility |

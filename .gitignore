@@ -1,0 +1,6 @@
+CLAUDE-HANDOFF.md
+.env
+.venv
+__pycache__/
+*.egg-info/
+.DS_Store
