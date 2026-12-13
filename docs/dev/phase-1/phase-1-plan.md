@@ -164,8 +164,8 @@ instance (handoff line 35), not a mock.
 - [x] Contracts defined with `RunState` enum and event payload (Step 2)
 - [x] Schema applied with `idempotency_key` unique constraint (Step 3)
 - [x] Run + event inserted in one transaction; idempotency handled (Step 4)
-- [ ] POST returns 202 after commit; GET returns status; 422 on bad input (Step 5)
-- [ ] Same key + payload → original run ID; same key + different payload → 409
+- [x] POST returns 202 after commit; GET returns status; 422 on bad input (Step 5)
+- [x] Same key + payload → original run ID; same key + different payload → 409
 - [ ] Concurrent double submission → exactly one run + one event
 - [ ] Accepted run survives an API restart
 - [ ] `pytest tests/test_api.py` green against real PostgreSQL

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
 
 if [[ ! -f .env || ! -x .venv/bin/python ]]; then
   printf 'Expected .env and .venv/bin/python in the project root.\n' >&2

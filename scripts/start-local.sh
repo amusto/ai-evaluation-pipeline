@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
 
 if [[ $# -gt 1 || ( $# -eq 1 && "$1" != "--init-db" ) ]]; then
   printf 'Usage: bash start-local.sh [--init-db]\n' >&2
