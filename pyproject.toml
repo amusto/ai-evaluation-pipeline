@@ -1,0 +1,19 @@
+[project]
+name = "ai-evaluation-pipeline"
+version = "0.1.0"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "psycopg[binary,pool]",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "httpx"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["api", "worker", "shared"]

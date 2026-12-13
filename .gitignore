@@ -1,0 +1,12 @@
+# Documentation
+CLAUDE-HANDOFF.md
+
+# Local env variables
+.env
+.venv
+
+# Python setup files
+__pycache__/
+*.egg-info/
+.DS_Store
+
