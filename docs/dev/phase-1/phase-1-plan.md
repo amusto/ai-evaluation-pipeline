@@ -1,8 +1,8 @@
 # Phase 1 · Accept a run and persist the event
 
-Status: **PLAN** — implementation not started.
+Status: **COMPLETE** — all steps implemented and verified.
 Owner: Armando
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 
 Day 1, morning. This phase is **entirely local** (FastAPI + PostgreSQL); no
 Databricks is involved. The scaffold files are still empty, so Phase 1 also
@@ -160,12 +160,12 @@ instance (handoff line 35), not a mock.
 
 ## Phase 1 completion checklist
 
-- [ ] Project installs; FastAPI and psycopg import; local Postgres reachable
+- [x] Project installs; FastAPI and psycopg import; local Postgres reachable
 - [x] Contracts defined with `RunState` enum and event payload (Step 2)
 - [x] Schema applied with `idempotency_key` unique constraint (Step 3)
 - [x] Run + event inserted in one transaction; idempotency handled (Step 4)
 - [x] POST returns 202 after commit; GET returns status; 422 on bad input (Step 5)
 - [x] Same key + payload → original run ID; same key + different payload → 409
-- [ ] Concurrent double submission → exactly one run + one event
-- [ ] Accepted run survives an API restart
-- [ ] `pytest tests/test_api.py` green against real PostgreSQL
+- [x] Concurrent double submission → exactly one run + one event
+- [x] Accepted run survives an API restart
+- [x] `pytest tests/test_api.py` green against real PostgreSQL
